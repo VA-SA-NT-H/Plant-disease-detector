@@ -1,0 +1,21 @@
+# Environments
+env/
+venv/
+.env
+ml_model/venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+.idea/
+
+# Large Datasets and Logs
+ml_model/dataset/
+*.log
+
+# We WILL commit final_model.keras and model.tflite since they are small enough (under 100MB)
+# and are required to actually run the web server after cloning.

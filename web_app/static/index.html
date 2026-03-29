@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Disease Predictor AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="blob-bg"></div>
+    <div class="blob-bg blob-2"></div>
+    
+    <div class="glass-container">
+        <header>
+            <h1>AgriAI 🌿</h1>
+            <p>Smart Plant Disease & Severity Detector</p>
+        </header>
+
+        <div class="upload-zone" id="drop-zone">
+            <div class="upload-content">
+                <svg width="50" height="50" viewBox="0 0 24 24" fill="none" class="upload-icon">
+                    <path d="M12 4L12 16M12 4L8 8M12 4L16 8M4 17L4 19C4 20.1046 4.89543 21 6 21L18 21C19.1046 21 20 20.1046 20 19L20 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <h3>Drag & Drop your leaf image</h3>
+                <p>or click to browse from device</p>
+                <input type="file" id="file-input" accept="image/*" hidden>
+            </div>
+            <img id="image-preview" src="" alt="Preview" hidden>
+        </div>
+
+        <button id="analyze-btn" class="glow-btn" disabled>Scan Leaf 🔍</button>
+
+        <div id="results-panel" class="results-panel hidden">
+            <div class="result-card main-result">
+                <h4>Diagnosis</h4>
+                <h2 id="disease-name">---</h2>
+                <div class="progress-bar">
+                    <div id="confidence-fill" class="progress-fill"></div>
+                </div>
+                <p id="confidence-text">Confidence: 0%</p>
+            </div>
+            
+            <div class="result-card severity-card">
+                <h4>Severity Level</h4>
+                <h3 id="severity-level">---</h3>
+            </div>
+        </div>
+        
+        <div id="loader" class="loader hidden">
+            <div class="spinner"></div>
+            <p>Analyzing botanical structure...</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
